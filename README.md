@@ -1,3 +1,4 @@
 # Talent-trail
 Digital portfolio 
-https://github.com/munazzahfathima2/Talent-trail/commits?author=munazzahfathima2
+
+https://munazzahfathima2.github.io/Talent-trail/
